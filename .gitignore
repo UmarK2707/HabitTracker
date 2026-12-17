@@ -1,0 +1,7 @@
+data/
+data/backups/
+*.tmp.json
+node_modules/
+.DS_Store
+Thumbs.db
+.vercel
